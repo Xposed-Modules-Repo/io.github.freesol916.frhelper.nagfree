@@ -1,5 +1,16 @@
 # 法语助手去弹窗 · NagFree
 
+<p align="center">
+  <a href="https://github.com/Xposed-Modules-Repo/io.github.freesol916.frhelper.nagfree/releases/latest">
+    <img alt="Release" src="https://img.shields.io/github/v/release/Xposed-Modules-Repo/io.github.freesol916.frhelper.nagfree?style=for-the-badge&labelColor=0d1117&color=00e5ff&logo=github&logoColor=white">
+  </a>
+  <a href="https://github.com/Xposed-Modules-Repo/io.github.freesol916.frhelper.nagfree/releases">
+    <img alt="Downloads" src="https://img.shields.io/github/downloads/Xposed-Modules-Repo/io.github.freesol916.frhelper.nagfree/total?style=for-the-badge&labelColor=0d1117&color=39ff88&logo=android&logoColor=white">
+  </a>
+  <img alt="LSPosed" src="https://img.shields.io/badge/LSPosed-API%20102-a855f7?style=for-the-badge&labelColor=0d1117">
+  <img alt="Target" src="https://img.shields.io/badge/%E6%B3%95%E8%AF%AD%E5%8A%A9%E6%89%8B-a78bfa?style=for-the-badge&labelColor=0d1117">
+</p>
+
 > LSPosed 模块（LibXposed API 102），作用域仅 `com.eusoft.frhelper`。
 >
 > **下载**：[Releases](https://github.com/Xposed-Modules-Repo/io.github.freesol916.frhelper.nagfree/releases)
